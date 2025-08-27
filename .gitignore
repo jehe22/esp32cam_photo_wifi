@@ -1,1 +1,4 @@
-photo_wifi_udp_server/build
+photo_wifi_udp_server/build/
+photo_wifi_udp_server/sdkconfig
+photo_wifi_udp_server/sdkconfig.old
+photo_wifi_udp_client/build/
